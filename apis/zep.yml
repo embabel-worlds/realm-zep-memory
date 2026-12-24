@@ -8,3 +8,4 @@
   headers:
     Authorization: "Api-Key ${ZEP_API_KEY}"
   operation-ids: [graphSearch]
+  write-operation-ids: []   # graphSearch is a POST, but it only searches
